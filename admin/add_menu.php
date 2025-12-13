@@ -232,8 +232,8 @@ if (isset($_POST['submit'])) {
                                                         <div class="col-md-6">
                                                             <div class="form-group">
                                                                 <label class="control-label">Price </label>
-                                                                <input type="text" name="price" class="form-control"
-                                                                    placeholder="₹">
+                                                                <input type="number" name="price" class="form-control"
+                                                                    placeholder="₹" min="0">
                                                             </div>
                                                         </div>
 

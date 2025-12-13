@@ -25,6 +25,8 @@
         </li>
         <li> <a href="all_orders.php"><i class="fa fa-shopping-cart" aria-hidden="true"></i><span>Orders</span></a></li>
         <li> <a href="all_enquires.php"><i class="fa fa-shopping-cart" aria-hidden="true"></i><span>Messages</span></a></li>
+        <li> <a href="send_otp.php"><i class="fa fa-key" aria-hidden="true"></i><span>Send OTP</span></a></li>
+        <li> <a href="settings.php"><i class="fa fa-cog" aria-hidden="true"></i><span>Settings</span></a></li>
 
     </ul>
 </nav>
