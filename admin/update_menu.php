@@ -203,7 +203,7 @@ if(isset($_POST['submit']))           //if upload btn is pressed
                                                         <div class="col-md-6">
                                                             <div class="form-group">
                                                                 <label class="control-label">Price </label>
-                                                                <input type="text" name="price" value="<?php echo str_replace('$', '', $roww['price']);?>" class="form-control" placeholder="₹">
+                                                                <input type="number" name="price" value="<?php echo str_replace('$', '', $roww['price']);?>" class="form-control" placeholder="₹" min="0">
                                                             </div>
                                                         </div>
 
